@@ -17,4 +17,5 @@ $firstName = "kaif";
 $secondName = "Siddiqui";
 $fullName = $firstName . " " . $secondName;
 echo "Full Name : " . $fullName;
+echo "Full Name : " . $fullName;
 ?>
