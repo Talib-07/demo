@@ -1,3 +1,4 @@
 <?php
-echo "Hello, World!";
+$txt = "W3Schools.com";
+echo "I love $txt!";
 ?>
