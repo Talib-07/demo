@@ -1,0 +1,115 @@
+/* ================= GLOBAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: #0d0d0d;
+    color: #ffffff;
+    line-height: 1.7;
+    padding-top: 70px;
+}
+
+/* ================= NAVBAR ================= */
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 40px;
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.logo {
+    color: #f0f005;
+    font-size: 26px;
+    font-weight: 700;
+}
+.logo {
+    font-style: inherit;
+}
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.nav-menu li a:hover {
+    color: #d6d3c6;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    background: url("https://images.pexels.com/photos/18218679/pexels-photo-18218679.jpeg") center/cover no-repeat;
+    height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero h1 {
+    font-size: 40px;
+    font-weight: 700;
+    z-index: 2;
+    color: hsl(106, 29%, 85%);
+    letter-spacing: 2px;
+}
+
+/* ================= SECTIONS ================= */
+
+section {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px 20px;
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+section h2 {
+    color: #ffcc00;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+/* ================= IMAGE BOX ================= */
+
+.image-box {
+    text-align: center;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 750px;
+    border-radius: 12px;
+    border: 2px solid #ffcc00;
+    box-shadow: 0px 0px 20px rgba(255, 204, 0, 0.3);
+}

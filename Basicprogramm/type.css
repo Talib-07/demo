@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap");
+
+p2 {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.kk {
+  color: rgb(133, 191, 18);
+}
+h1 {
+  color: darkolivegreen;
+}
+h1 {
+  font-family: "Stack Sans Notch", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p1 {
+  font-size: larger;
+}
+h1 {
+  text-align: center;
+}
+h2 {
+  text-align: center;
+}
+p1 {
+  font-family: "Stack Sans Notch", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+p1 {
+    color: rgb(138, 127, 12);
+}
+.img-fit {
+    width: 100%;
+    height: auto;
+}
+.img-contain {
+    width: 50%;
+    height: 200px;       /* change height as per need */
+    object-fit: contain; 
+    background-color: #000;   /* optional padding background */
+}
+.bg{
+    color: darkgoldenrod;
+}
